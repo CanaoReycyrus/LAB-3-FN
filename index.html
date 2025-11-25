@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Grid Activity</title>
+
+    <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+
+    <style>
+      
+        .box{
+            border:1px solid gray;
+            background:lightgray;
+            padding:12px;
+            text-align:center;
+            margin:6px 0;
+        }
+
+        .header {background:aquamarine;}
+        .sidebar{background:burlywood;}
+        .main{background:aqua;}
+        .sub{background:lightblue;}
+        .footer{background:aquamarine;}
+
+        .sidebar ul{
+            list-style:none;
+            padding-left: 0;
+            margin-top:10px;
+        }
+
+        .sidebar ul li a{
+            text-decoration:none;
+            color:black;
+        }
+        .sidebar ul li a:hover{
+            color:blue;
+        }
+
+        @media (max-width:768px){
+            .box{padding:10px;}
+        }
+    </style>
+</head>
+
+<body class="p-3">
+
+<div class="container">
+
+    <div class="row">
+        <div class="col-12 box header">Header</div>
+    </div>
+
+    <div class="row">
+
+        <div class="col-md-4 box sidebar">
+            Sidebar
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="col-md-8 box main">
+            Main Content
+
+            <div class="row" style="margin-top:12px;">
+                <div class="col-md-6 box sub">Sub Content 1</div>
+                <div class="col-md-6 box sub">Sub Content 2</div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-12 box footer">Footer</div>
+    </div>
+</div>
+
+<script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
